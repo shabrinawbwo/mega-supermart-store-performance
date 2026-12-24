@@ -9,10 +9,10 @@ Mega Supermart is an educational case organisation. In this case study, the mana
 - **Group project (RDAMP Group 3, four members).** Allocated stores: ST02 (Edmonton), ST09 (Brandon) and ST10 (Regina). I did not analyse the other stores.
 - **Period:** calendar years 2024 (366 days) and 2025 (365 days).
 - **Tools I used:** MySQL (scripts require 8.0 or later) and MySQL Workbench 8.0 CE.
-- **My role: data preparation.** I loaded, profiled and cleaned the raw files, built the combined tables and analysis views, ran the control checks and exported the result tables. Question 1, Question 2, the dashboard and the management briefing were produced by teammates. See [`docs/contribution.md`](docs/contribution.md) for the exact split.
+- **My role: data preparation.** I loaded, profiled and cleaned the raw files, built the combined tables and analysis views, ran the control checks and exported the result tables. Question 1, Question 2, the dashboard and the management briefing were produced by teammates. See [`docs/contribution.md`](contribution.md) for the exact split.
 
 ## Preview
-![Group dashboard preview](images/dashboard-preview.png)
+![Group dashboard preview](dashboard_group3.png)
 
 The dashboard was built by teammate Agyei Michael. It is shown here as a group output, not my work.
 
@@ -84,13 +84,17 @@ I was the data-preparation member (Member 1 in the brief). I:
 - ran the control checks and exported the result tables, and wrote the handover notes for the team.
 
 I used AI assistance (Claude) to draft the SQL scripts and notes. I ran, debugged and checked the scripts myself.
-Question 1 (Veronica Wanjiku), Question 2 (Wilfred Chizurukeme), the dashboard and the management briefing (Agyei Michael) are teammates' work, which I credit and do not claim. Details are in [`docs/contribution.md`](docs/contribution.md).
+Question 1 (Veronica Wanjiku), Question 2 (Wilfred Chizurukeme), the dashboard and the management briefing (Agyei Michael) are teammates' work, which I credit and do not claim. Details are in [`docs/contribution.md`](contribution.md).
 
 ## How to reproduce or review
-See [reproduction steps](docs/reproduce.md).
-- Report: [`reports/Group3_Task3_Management_Briefing.pdf`](reports/Group3_Task3_Management_Briefing.pdf) (group briefing)
-- SQL: [`sql/`](sql/) (scripts 01 to 04)
-- Raw data is not publicly available. See [`data/README.md`](data/README.md).
+See [reproduction steps](reproduce.md).
+- Report: [`reports/Group 3_Report`](Group3_Task3_Management_Briefing.pdf) (group briefing)
+- SQL: [`sql/profiling`](1_G3_setup_profiling.sql)
+[`sql/cleaning`](2_G3_cleaning.sql)
+[`sql/relation`](3_G3_relationship.sql)
+[`sql/metrics`](4_G3_metrics.sql)
+(scripts 01 to 04)
+- Raw data is not publicly available. See [`data/README.md`](data_README.md).
 
 ## What I improved after feedback
 **Feedback received (Task 3 contribution summary).** The reviewer rated my own-contribution evidence as strong. They asked for two improvements:
